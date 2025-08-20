@@ -1,0 +1,2 @@
+Para se chegar no valor 0xFFFFFFFF o sinal deve ser propagado, para se chegar no valor 0x000000FF o sinal não deve ser propagado.
+Após a execuçção do programa e o print do número 0xFFFFFFFF, é verificável que a linguagem C propaga o sinal.

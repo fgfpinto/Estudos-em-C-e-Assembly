@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+
+
+void show(const char *str, int value, int *r);
+
+
+
+int retorno = 0;
+
+
+
+int main()
+
+{
+
+   show("Hello", 123, &retorno);
+
+   printf("Retorno: %d\n", retorno);
+
+   return 0;
+
+}

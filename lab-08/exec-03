@@ -1,0 +1,23 @@
+Na primeira chamada da função dump o vary.a vai carregar um inteiro que vai ter a posição dos seus bytes e endereços printadas na tela.
+
+a:
+0x100 - 0xA4
+0x101 - 0xA3
+0x102 - 0xA2
+0x103 - 0xA1
+
+na segunda chamada do dump o vary.b carrega um short que vai ter seus bytes escrita por cima dos 2 primeiros bytes do INT anterior por conta do UNION.
+
+b:
+0x100 - 0xA2  }  short
+0x101 - 0xA1  }  short
+0x102 - 0xA2  } int antigo
+0x103 - 0xA1  } int antigo
+
+na terceira chamada do dump o vary.b carrega um short que vai ter a posição do seu byte escrita por cima do primeiro byte do UNION.
+
+c:
+0x100 - 0xC1  } Char
+0x101 - 0xA1  } Short antigo
+0x102 - 0xA2  } int antigo
+0x103 - 0xA1  } int antigo

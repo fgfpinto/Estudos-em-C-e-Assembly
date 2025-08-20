@@ -1,0 +1,20 @@
+Será impresso na tela o endereço dos bytes da struct, os bytes e o padding.
+o alinhamento da struct na memória será algo assim:
+
+  INT	       short 		int
+A A A A | B B  PADD PADD  | C C C C |
+
+
+creio que algo como:
+0x100 - A4
+0x101 - A3
+0x102 - A2
+0x103 - A1
+0x104 - B2
+0x105 - B1
+0x106 - PADDING
+0x107 - PADDING
+0x108 - C4
+0x109 - C3 
+0x10A - C2
+0x10B - C1

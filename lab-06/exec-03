@@ -1,0 +1,21 @@
+prog-01.c
+
+Esse código declara x e y
+printa as duas variáveis
+depois ela verifica se x é menor que y e printa sim caso seja, printa não caso não.
+no caso x é printado como %d e vai ser um número negativo, porém ele é comparado sem sinal
+e a resposta será não
+
+prog-02.c
+
+Esse código declara x e y
+printa as duas variáveis
+depois ela verifica se x é menor que y e printa sim caso seja, printa não caso não.
+no caso x é comparado com y com sinal e por ser negativo claro que é menor que y então a resposta é sim.
+
+prog-03.c
+
+Esse código declara x e y
+printa as duas variáveis
+depois ela verifica se x é menor que y e printa sim caso seja, printa não caso não.
+nesse caso x é int e y unsigned, pelas regras da linguagem C, x é convertido em unsigned que faz dele um número maior que 2 logo a resposta é não.

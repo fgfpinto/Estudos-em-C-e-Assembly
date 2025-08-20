@@ -1,0 +1,6 @@
+1.a Porque add no "calc.o" é uma referência para uma função que está na main
+e ainda está indefinida, logo os zeros são o espaço total que o programa
+tera, aproximadamente 4Gb sendo 2Gb negativos e 2Gb positivos. -2^31 e 
+2^31-1
+
+1.b 

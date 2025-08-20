@@ -1,0 +1,9 @@
+O programa irá printar cada byte que compõe o número da entrada em hexadecimal.
+
+-3 = 0xFFFD
+-151 = 0xFFFFFF69
+150 = 0x96
+
+ele itera determinado número de vezes dependendo do tipo da entrada no sizeof, short itera duas, int itera quatro e char itera uma.
+
+porém após a execução eu percebi que faltou dizer que também é printado o endereço de cada byte a cade iteração.

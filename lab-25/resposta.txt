@@ -1,0 +1,32 @@
+1. D acredito que seja dinâmico
+   U acredito que seja unsigned
+   T acreido que seja temporary
+
+   depois de usar o man nm
+
+   D é para initialized data section
+   U é para undefined
+   T é para TEXT section
+
+2. Acontece um erro de compilação, porque já existe uma variável "a" no arquivo.h. É um erro de compilação, pois,
+o erro acontece antes de ser gerado o arquivo objeto.
+
+2.1. O resultado foi diferente, porém não consigo explicar.
+
+2.2. Acontece um erro após a compilação, existem variáveis com o mesmo nome
+no meio dos arquivos objeto.
+
+2.3. Achei que daria algum erro por conta de ter o mesmo nome nas variáveis,
+ mas o programa apresentou a mesma saída do primeiro programa executado
+ " -1 = 0xFFFFFFFF "
+
+ 2.4 Pela repetição de resultados deduzi que essa execução não daria erro e 
+ sim repetiria o resultado de prog2 " -1441678558 = 0xAA11BB22 ". Não sei explicar
+ o motivo mas era isso mesmo. Foi sorte.
+
+ 3. Usualmente eu não saberia como calcular o tamanho do executável, depois de
+ olhar nas propriedades vi que tinha o tamanho de 16,9 Kb.
+
+ 3.1. O tamanho do executável não será o mesmo da questão anterior, pois,
+ com essa alteração o executável precisará descrever o vetor inteiro no arquivo
+ para construir o vetor. O tamanho do executável é de 1,1Mb

@@ -1,0 +1,30 @@
+Na primeira impressão a saida será:
+
+x.a = 2048;
+x.b = 17;
+x.c = vai ser um numero negativo grande;
+
+Na segunda impressão a saída será:
+com a alteração do ponteiro, ele vai ser direcionado para a posição de b, logo somente b será operado, fazendo a operação entre 17 ou 0x20 temos
+
+17  ->  0000 0000 0001 0001
+0x20->  0000 0000 0010 0000
+---------------------------
+        0000 0000 0011 0001
+
+totalizando 49
+        
+x.a = 2048; 
+x.b = 49;
+x.c = o mesmo numero negativo grande;
+
+na terceira impressão a saída será:
+ele faz um ponteiro de tamanho short (2), e na terceira posição (sexto e sétimo byte) ele atribui um numero qualquer que não vai alterar em nada pois ele estará mechendo no padding da estrutura.
+
+logo nada será alterado
+
+x.a = 2048 ;
+x.b = 49;
+x.c = o mesmo numero negativo grande;
+
+depois da execução verifiquei que o número é -889275714.
